@@ -1,0 +1,21 @@
+# Office / OS temporary files
+~$*
+*.tmp
+.DS_Store
+Thumbs.db
+
+# MATLAB / Simulink cache and intermediate build artifacts
+slprj/
+*.slxc
+*.elf
+*.autosave
+*.asv
+
+# Raw unorganized workspace originals (curated equivalents live in models/, firmware/, docs/, media/)
+AE_Project.slx.zip
+AE_Project_v2.slx/
+AE_Project_v2.slx.zip
+AE_Project_v3.slx
+AE_Project_v3_ert_rtw/
+Ae_REVIEW 1.pptx
+20260601_124323.mp4
